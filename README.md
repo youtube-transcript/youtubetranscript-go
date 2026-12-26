@@ -125,7 +125,7 @@ done, err := client.Batches.Wait(ctx, batch.ID, &yt.BatchWaitOptions{Timeout: 30
 zip, err := client.Batches.Export(ctx, batch.ID, &yt.BatchExportOptions{Format: "zip", Files: "srt", Timestamps: yt.Bool(true)})
 ```
 
-Batches need a bought credit pack. `Wait` defaults to a 1800 s timeout and a 3 s poll interval.
+Batches need a subscription or a credit pack. `Wait` defaults to a 1800 s timeout and a 3 s poll interval.
 
 ### `client.Account`
 
