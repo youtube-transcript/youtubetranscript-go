@@ -8,7 +8,7 @@ Go client for the [YouTubeTranscript.net](https://youtubetranscript.net) API: tr
 go get github.com/youtube-transcript/youtubetranscript-go
 ```
 
-Create an API key at <https://youtubetranscript.net/account/api-keys>. Requests spend the same credits as the website.
+Create an API key at <https://youtubetranscript.net/account/api-keys>. Requests spend the same credits as the website. Creating a key needs a [subscription or a credit pack](https://youtubetranscript.net/pricing).
 
 ## Quick start
 
